@@ -115,7 +115,7 @@
    "created": "2026-08-10",
    "updated": "2026-09-07",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119538": {
@@ -393,7 +393,7 @@
    "created": "2026-09-08",
    "updated": "2026-11-18",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119559": {
@@ -701,7 +701,7 @@
    "created": "2026-08-31",
    "updated": "2026-11-28",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119574": {
@@ -815,7 +815,7 @@
    "created": "2026-09-22",
    "updated": "2026-11-19",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false,
    "own": true,
    "officeKey": "haarlem",
@@ -1011,7 +1011,7 @@
    "created": "2026-09-24",
    "updated": "2026-11-25",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119589": {
@@ -1526,7 +1526,7 @@
    "created": "2026-10-09",
    "updated": "2026-10-29",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119607": {
@@ -1869,7 +1869,7 @@
    "created": "2026-10-16",
    "updated": "2026-11-30",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false,
    "own": true,
    "officeKey": "haarlem"
@@ -2073,7 +2073,7 @@
    "created": "2026-10-20",
    "updated": "2026-10-28",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119620": {
@@ -2386,7 +2386,7 @@
    "created": "2026-10-28",
    "updated": "2026-11-23",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119625": {
@@ -2471,7 +2471,7 @@
    "created": "2026-10-26",
    "updated": "2026-11-23",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false,
    "own": true,
    "officeKey": "haarlem"
@@ -2598,7 +2598,7 @@
    "created": "2026-11-02",
    "updated": "2026-11-27",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119630": {
@@ -2722,7 +2722,7 @@
    "created": "2026-11-04",
    "updated": "2026-11-26",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false,
    "dealOn": "2026-11-20",
    "closedOn": "2026-11-20"
@@ -2901,7 +2901,7 @@
    "created": "2026-10-30",
    "updated": "2026-11-23",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119638": {
@@ -2985,7 +2985,7 @@
    "created": "2026-11-09",
    "updated": "2026-11-16",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119639": {
@@ -3046,7 +3046,7 @@
    "created": "2026-11-09",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119643": {
@@ -3194,7 +3194,7 @@
    "created": "2026-11-11",
    "updated": "2026-11-11",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119645": {
@@ -3319,7 +3319,7 @@
    "created": "2026-11-11",
    "updated": "2026-11-23",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119647": {
@@ -3391,7 +3391,7 @@
    "created": "2026-11-13",
    "updated": "2026-11-26",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119649": {
@@ -3457,7 +3457,7 @@
    "created": "2026-11-02",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false,
    "dealOn": "2026-11-25",
    "closedOn": "2026-11-25"
@@ -3467,8 +3467,8 @@
    "kind": "rent",
    "own": false,
    "officeKey": "amsterdam",
-   "status": 0,
-   "statusKey": "nieuw",
+   "status": 1,
+   "statusKey": "beschikbaar",
    "active": true,
    "street": "'s-Gravesandeplein",
    "city": "Amsterdam",
@@ -3526,7 +3526,7 @@
    "created": "2026-11-16",
    "updated": "2026-11-17",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119651": {
@@ -3578,7 +3578,7 @@
    "created": "2026-11-16",
    "updated": "2026-11-23",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119652": {
@@ -3632,7 +3632,7 @@
    "created": "2026-11-17",
    "updated": "2026-11-27",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false,
    "dealOn": "2026-11-27"
   },
@@ -3692,7 +3692,7 @@
    "created": "2026-11-18",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119654": {
@@ -3750,7 +3750,7 @@
    "created": "2026-11-19",
    "updated": "2026-11-27",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false,
    "dealOn": "2026-11-27"
   },
@@ -3809,7 +3809,7 @@
    "created": "2026-11-19",
    "updated": "2026-11-20",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119656": {
@@ -3864,7 +3864,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-26",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119657": {
@@ -3935,7 +3935,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119658": {
@@ -4010,7 +4010,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119659": {
@@ -4071,7 +4071,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-24",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119660": {
@@ -4135,7 +4135,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-28",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119662": {
@@ -4187,7 +4187,7 @@
    "created": "2026-11-24",
    "updated": "2026-11-30",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119665": {
@@ -4241,7 +4241,7 @@
    "created": "2026-11-27",
    "updated": "2026-11-30",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119666": {
@@ -4303,7 +4303,7 @@
    "created": "2026-11-27",
    "updated": "2026-11-30",
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   },
   "11119667": {
@@ -4361,9 +4361,119 @@
    "created": "2026-11-30",
    "updated": "2026-11-30",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-01",
+   "withdrawn": false
+  },
+  "11119668": {
+   "id": "11119668",
+   "kind": "rent",
+   "own": false,
+   "officeKey": "amsterdam",
+   "status": 0,
+   "statusKey": "nieuw",
+   "active": true,
+   "street": "Bonairestraat",
+   "city": "Amsterdam",
+   "citySlug": "amsterdam",
+   "slug": "bonairestraat-11119668",
+   "typeNl": "Bovenwoning",
+   "price": 2550,
+   "surface": 59,
+   "rooms": 2,
+   "bathrooms": 1,
+   "outside": 15,
+   "plot": null,
+   "year": null,
+   "energy": "A_P",
+   "furnishing": null,
+   "furnishingEn": null,
+   "availableFrom": "2027-01-04",
+   "byAgreement": false,
+   "descriptionNl": "Bonairestraat, Amsterdam / Baarsjes (ca. 59m2) € 2550,- excl. G/W/E<br />\n<br />\nDit prachtige appartement is onlangs volledig gerenoveerd en beschikt over hoogwaardige afwerkingen en voorzieningen. Het appartement bevindt zich op de 4e verdieping en heeft twee ruime slaapkamers en een woonkamer met veel lichtinval.<br />\n<br />\nEén van de hoogtepunten van dit appartement is de moderne badkamer, met een luxe ligbad en prachtige marmeren wanden. Het is een heerlijke plek om te ontspannen na een lange dag werken of om even tot rust te komen in het weekend. Tevens is de badkamer voorzien van een toilet en de doucheruimte. De open keuken bevindt zich in de woonkamer en beschikt over alle benodigde apparatuur, waaronder een koelkast, vriezer, oven, inductiekookplaat en vaatwasser. Een ander uniek kenmerk van het appartement is het ruime dakterras, welke op het westen is gelegen, waardoor u kunt genieten van de middag- en avondzon. <br />\n<br />\nHet appartement bevindt zich in de levendige en populaire wijk De Baarsjes in Amsterdam. Verschillende winkels, restaurants en cafés zijn in de nabije omgeving gelegen. Daarnaast zijn de supermarkten om de hoek gelegen, waardoor het gemakkelijk is om uw dagelijkse boodschappen te doen.  Bovendien zijn de mooiste hotspots van Amsterdam, het Vondelpark en het Rembrandtpark, op loopafstand bereikbaar. Tevens is het appartement gunstige gelegen door de goede verbinding met het openbaar vervoer en is de ringweg A10 gemakkelijk te bereiken.<br />\n<br />\nKortom, een prachtig modern appartement in een populaire buurt in Amsterdam!",
+   "descriptionEn": "Bonairestraat, Amsterdam / Baarsjes (apprx. 59m2) € 2550,- excl. G/W/E<br />\n<br />\nThis beautiful apartment has recently been completely renovated and features high quality finishes and amenities. The apartment is located on the 4th floor and has two spacious bedrooms and a living room with lots of natural light.<br />\n<br />\nOne of the highlights of this apartment is the modern bathroom, with a luxurious bathtub and beautiful marble walls. It is a wonderful place to relax after a long day at work or to unwind during the weekend. The bathroom also provides a toilet and spacious shower. The open kitchen is located in the living room and is well equipped with all the necessary appliances, including a fridge, freezer, oven, induction hob and dishwasher. Another unique feature of the apartment is the very spacious balcony, facing the west and therefore allowing you to enjoy the afternoon and evening sun. <br />\n<br />\nThe apartment is located in the popular neighbourhood of De Baarsjes in Amsterdam. Several stores, restaurants and cafes are located nearby. Also the supermarkets are located around the corner, making it easy to do your daily shopping. Moreover, Amsterdam's most beautiful hotspots, the Vondelpark and the Rembrandtpark, are within walking distance. The flat is also conveniently located due to the good connection with public transport and the A10 ring road is easy to reach.<br />\n<br />\nIn short, a beautiful modern apartment in a popular neighborhood in Amsterdam!",
+   "images": [
+    "690b146d782b99c1.jpg",
+    "36d2979ef9594656.jpg",
+    "83394cb686e408db.jpg",
+    "ce2213d44bd356c9.jpg",
+    "d97d1d3afdea2fad.jpg",
+    "fab22cd3b826fb53.jpg",
+    "ee7194b242e22b95.jpg",
+    "b64878ec3b34171e.jpg",
+    "e247800a298ed8ef.jpg",
+    "ff3f796a48cc8ad6.jpg",
+    "46d15f7256fc9ee9.jpg",
+    "0a587883a8ebfb0e.jpg",
+    "a8109ed46a1e4e55.jpg",
+    "1dd351542f0cc858.jpg",
+    "26332f72c50df3ab.jpg",
+    "1e9917ec73cf41a0.jpg",
+    "99b8eab49fab3cd0.jpg"
+   ],
+   "sourceUrl": "bovenwoning-te-huur/amsterdam/bonairestraat/11119668.html",
+   "online": "2026-11-30",
+   "created": "2026-11-30",
+   "updated": "2026-11-30",
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-01",
+   "withdrawn": false
+  },
+  "11119669": {
+   "id": "11119669",
+   "kind": "rent",
+   "own": false,
+   "officeKey": "amsterdam",
+   "status": 0,
+   "statusKey": "nieuw",
+   "active": true,
+   "street": "Mary van der Sluisstraat",
+   "city": "Amsterdam",
+   "citySlug": "amsterdam",
+   "slug": "mary-van-der-sluisstraat-11119669",
+   "typeNl": "Bovenwoning",
+   "price": 2625,
+   "surface": 90,
+   "rooms": 3,
+   "bathrooms": 2,
+   "outside": 8,
+   "plot": null,
+   "year": 2017,
+   "energy": "A",
+   "furnishing": "Gemeubileerd",
+   "furnishingEn": "Furnished",
+   "availableFrom": "2027-02-01",
+   "byAgreement": false,
+   "descriptionNl": "Mary van Sluisstraat, Amsterdam/ Zeeburgereiland (ca. 90m2) € 2625,- excl. G/W/E<br />\n<br />\nDit ruime moderne appartement ligt op het populaire Zeeburgereiland en bevindt zich op de vijfde verdieping, bereikbaar via trap of lift. Het appartement wordt gemeubileerd opgeleverd. <br />\n<br />\nBij binnenkomst in de hal zijn alle vertrekken direct toegankelijk. De lichte en ruime woonkamer biedt een prachtig uitzicht op het IJ. De open keuken is volledig uitgerust met o.a. koelkast, vriezer, 4-pits elektrische kookplaat, oven en magnetron. Middels de grote schuifdeuren is het royale balkon toegankelijk, welke is gelegen op het westen. <br />\n<br />\nHet appartement beschikt over twee slaapkamers. De master bedroom is ingericht met een tweepersoonsbed en ruime kledingkast. De tweede slaapkamer heeft een kledingkast, bureau en bureaustoel – perfect als logeer- of werkkamer. Beide kamers bieden toegang tot het balkon. De badkamer is voorzien van een inloopdouche en modern wastafelmeubel. Daarnaast vind je in de hal een separaat toilet en een praktische wasruimte met wasmachine en droger.<br />\n<br />\nZeeburgereiland ligt binnen de ring A10, ten oosten van de Indische Buurt en het Oostelijk Havengebied en ten westen van IJburg. De Piet Heintunnel en de Amsterdamsebrug brengen je vanaf het Zeeburgereiland naar het centrum en de Schellingwouderbrug is de verbinding naar Noord. Zeeburgereiland wordt geheel omsloten door het water van het IJ en het Amsterdam-Rijnkanaal.<br />\n<br />\nIn de directe omgeving vindt u tal van winkels, horecagelegenheden, recreatievoorzieningen en scholen. Uitstekend openbaar vervoer naar de binnenstad. De tram brengt u binnen 10 minuten naar centraal station en de ring A10, A1, A2, of A9 richting Schiphol bevinden zich in de nabije omgeving.",
+   "descriptionEn": "Mary van Sluisstraat, Amsterdam/ Zeeburgereiland (apprx. 90m2) € 2625,- excl. G/W/E<br />\n<br />\nThis spacious modern apartment is located on the popular Zeeburgereiland and is situated on the fifth floor, accessible by stairs or elevator. The apartment comes furnished. <br />\n<br />\nUpon entering the hall, all rooms are immediately accessible. The bright and spacious living room offers a beautiful view of the IJ. The open kitchen is fully equipped with a refrigerator, freezer, 4-burner electric hob, oven, and microwave. The large sliding doors open onto the spacious west-facing balcony. <br />\n<br />\nThe apartment has two bedrooms. The master bedroom is furnished with a double bed and a spacious wardrobe. The second bedroom has a wardrobe, desk, and desk chair—perfect as a guest room or study. Both rooms offer access to the balcony. The bathroom has a walk-in shower and modern sink unit. In addition, you will find a separate toilet and a practical laundry room with washing machine and dryer in the hall.<br />\n<br />\nZeeburgereiland is located within the A10 ring road, east of the Indische Buurt and the Oostelijk Havengebied and west of IJburg. The Piet Heintunnel and the Amsterdamsebrug take you from Zeeburgereiland to the city center, and the Schellingwouderbrug connects you to Noord. Zeeburgereiland is completely surrounded by the water of the IJ and the Amsterdam-Rijnkanaal.<br />\n<br />\nThere are numerous shops, restaurants, recreational facilities, and schools in the immediate vicinity. Excellent public transport links to the city center. The tram takes you to Central Station in 10 minutes, and the A10, A1, A2, or A9 ring roads to Schiphol Airport are nearby.",
+   "images": [
+    "f93531532e3cf66e.png",
+    "f279cf580ba32d9c.jpg",
+    "c61cd5bfb178afe9.jpg",
+    "6dfeb51515291ed0.jpg",
+    "078095008320fcb8.jpg",
+    "0400c294a28db1cb.jpg",
+    "de3bffe2e416cbdf.jpg",
+    "3c8176de9c216b63.jpg",
+    "451a42512212313e.jpg",
+    "3ad9ee49a43ac43c.jpg",
+    "1c137bb383e7fec0.jpg",
+    "a200837de98e3e07.jpg",
+    "31f95466c0467474.jpg",
+    "1ce838374ecdf77c.jpg",
+    "ad55ce62eb151017.jpg",
+    "446c334b2c8d8371.jpg",
+    "f2eea95e5326df4f.jpg",
+    "8d1c7328e591a774.jpg",
+    "4e73295a77c4b4ce.jpg"
+   ],
+   "sourceUrl": "bovenwoning-te-huur/amsterdam/mary-van-der-sluisstraat/11119669.html",
+   "online": "2026-11-30",
+   "created": "2026-11-30",
+   "updated": "2026-11-30",
+   "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-01",
    "withdrawn": false
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
