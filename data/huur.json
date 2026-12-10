@@ -115,7 +115,7 @@
    "created": "2026-08-10",
    "updated": "2026-09-07",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119538": {
@@ -702,7 +702,7 @@
    "created": "2026-08-31",
    "updated": "2026-11-28",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119574": {
@@ -1012,7 +1012,7 @@
    "created": "2026-09-24",
    "updated": "2026-12-08",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "dealOn": "2026-12-08",
    "closedOn": "2026-12-08"
@@ -1529,7 +1529,7 @@
    "created": "2026-10-09",
    "updated": "2026-10-29",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119607": {
@@ -1872,7 +1872,7 @@
    "created": "2026-10-16",
    "updated": "2026-12-01",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "own": true,
    "officeKey": "haarlem",
@@ -2078,7 +2078,7 @@
    "created": "2026-10-20",
    "updated": "2026-10-28",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119620": {
@@ -2391,7 +2391,7 @@
    "created": "2026-10-28",
    "updated": "2026-12-07",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "dealOn": "2026-12-03"
   },
@@ -2605,7 +2605,7 @@
    "created": "2026-11-02",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119630": {
@@ -2908,7 +2908,7 @@
    "created": "2026-10-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119638": {
@@ -2992,7 +2992,7 @@
    "created": "2026-11-09",
    "updated": "2026-11-16",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119639": {
@@ -3053,7 +3053,7 @@
    "created": "2026-11-09",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "dealOn": "2026-12-07"
   },
@@ -3202,7 +3202,7 @@
    "created": "2026-11-11",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "dealOn": "2026-12-08",
    "closedOn": "2026-12-08"
@@ -3329,7 +3329,7 @@
    "created": "2026-11-11",
    "updated": "2026-12-01",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119647": {
@@ -3401,7 +3401,7 @@
    "created": "2026-11-13",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119649": {
@@ -3536,7 +3536,7 @@
    "created": "2026-11-16",
    "updated": "2026-11-17",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119651": {
@@ -3588,7 +3588,7 @@
    "created": "2026-11-16",
    "updated": "2026-12-02",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119652": {
@@ -3642,7 +3642,7 @@
    "created": "2026-11-17",
    "updated": "2026-12-09",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "dealOn": "2026-11-27"
   },
@@ -3702,7 +3702,7 @@
    "created": "2026-11-18",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119654": {
@@ -3760,7 +3760,7 @@
    "created": "2026-11-19",
    "updated": "2026-11-27",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "dealOn": "2026-11-27"
   },
@@ -3819,7 +3819,7 @@
    "created": "2026-11-19",
    "updated": "2026-12-01",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "dealOn": "2026-12-01"
   },
@@ -3875,7 +3875,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false,
    "dealOn": "2026-12-09",
    "closedOn": "2026-12-09"
@@ -3948,7 +3948,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119658": {
@@ -4023,7 +4023,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119659": {
@@ -4084,7 +4084,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119660": {
@@ -4148,7 +4148,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-28",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119662": {
@@ -4200,7 +4200,7 @@
    "created": "2026-11-24",
    "updated": "2026-12-02",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119665": {
@@ -4254,7 +4254,7 @@
    "created": "2026-11-27",
    "updated": "2026-11-30",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119666": {
@@ -4316,7 +4316,7 @@
    "created": "2026-11-27",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119667": {
@@ -4374,7 +4374,7 @@
    "created": "2026-11-30",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119668": {
@@ -4428,7 +4428,7 @@
    "created": "2026-11-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119669": {
@@ -4484,7 +4484,7 @@
    "created": "2026-11-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119670": {
@@ -4546,7 +4546,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-02",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119671": {
@@ -4605,7 +4605,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-04",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119672": {
@@ -4662,7 +4662,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-02",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119673": {
@@ -4749,7 +4749,7 @@
    "created": "2026-12-02",
    "updated": "2026-12-07",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119674": {
@@ -4811,7 +4811,7 @@
    "created": "2026-12-03",
    "updated": "2026-12-04",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119675": {
@@ -4876,7 +4876,7 @@
    "created": "2026-12-03",
    "updated": "2026-12-07",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119676": {
@@ -4929,7 +4929,7 @@
    "created": "2026-12-07",
    "updated": "2026-12-09",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   },
   "11119677": {
@@ -4980,9 +4980,9 @@
    "created": "2026-12-04",
    "updated": "2026-12-09",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09",
+   "lastSeen": "2026-12-10",
    "withdrawn": false
   }
  },
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
