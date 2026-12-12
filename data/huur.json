@@ -115,7 +115,7 @@
    "created": "2026-08-10",
    "updated": "2026-09-07",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119538": {
@@ -702,7 +702,7 @@
    "created": "2026-08-31",
    "updated": "2026-11-28",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119574": {
@@ -1012,7 +1012,7 @@
    "created": "2026-09-24",
    "updated": "2026-12-08",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false,
    "dealOn": "2026-12-08",
    "closedOn": "2026-12-08"
@@ -1529,7 +1529,7 @@
    "created": "2026-10-09",
    "updated": "2026-10-29",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119607": {
@@ -1872,7 +1872,7 @@
    "created": "2026-10-16",
    "updated": "2026-12-01",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false,
    "own": true,
    "officeKey": "haarlem",
@@ -2078,7 +2078,7 @@
    "created": "2026-10-20",
    "updated": "2026-10-28",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119620": {
@@ -2606,7 +2606,7 @@
    "created": "2026-11-02",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119630": {
@@ -2909,7 +2909,7 @@
    "created": "2026-10-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119638": {
@@ -2993,7 +2993,7 @@
    "created": "2026-11-09",
    "updated": "2026-11-16",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119639": {
@@ -3054,7 +3054,7 @@
    "created": "2026-11-09",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false,
    "dealOn": "2026-12-07"
   },
@@ -3203,7 +3203,7 @@
    "created": "2026-11-11",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false,
    "dealOn": "2026-12-08",
    "closedOn": "2026-12-08"
@@ -3330,7 +3330,7 @@
    "created": "2026-11-11",
    "updated": "2026-12-01",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119647": {
@@ -3402,7 +3402,7 @@
    "created": "2026-11-13",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119649": {
@@ -3537,7 +3537,7 @@
    "created": "2026-11-16",
    "updated": "2026-12-11",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119651": {
@@ -3589,7 +3589,7 @@
    "created": "2026-11-16",
    "updated": "2026-12-02",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119652": {
@@ -3643,7 +3643,7 @@
    "created": "2026-11-17",
    "updated": "2026-12-09",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false,
    "dealOn": "2026-11-27"
   },
@@ -3703,7 +3703,7 @@
    "created": "2026-11-18",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119654": {
@@ -3761,7 +3761,7 @@
    "created": "2026-11-19",
    "updated": "2026-12-10",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false,
    "dealOn": "2026-11-27",
    "closedOn": "2026-12-11"
@@ -3878,7 +3878,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false,
    "dealOn": "2026-12-09",
    "closedOn": "2026-12-09"
@@ -3951,7 +3951,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119658": {
@@ -4026,7 +4026,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119659": {
@@ -4087,7 +4087,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119660": {
@@ -4151,7 +4151,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-28",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119662": {
@@ -4203,7 +4203,7 @@
    "created": "2026-11-24",
    "updated": "2026-12-10",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false,
    "dealOn": "2026-12-11",
    "closedOn": "2026-12-11"
@@ -4259,7 +4259,7 @@
    "created": "2026-11-27",
    "updated": "2026-11-30",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119666": {
@@ -4321,7 +4321,7 @@
    "created": "2026-11-27",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119667": {
@@ -4352,34 +4352,34 @@
    "descriptionNl": "Nijenburg, Amsterdam/Buitenveldert (ca. 83 m²) | € 2.850,- excl. G/W/E<br />\nDit moderne en zonnige 3-kamerappartement van circa 83 m² is gelegen in een rustige en groene woonomgeving in Amsterdam Buitenveldert. De woning is in 2021 volledig en hoogwaardig gerenoveerd en met een luxe afwerking. Het appartement bevindt zich op de vijfde verdieping van het complex, bereikbaar met de lift, en biedt een prachtig vrij uitzicht over het omliggende groen, het water en de stad.<br />\n<br />\nDankzij de grote raampartijen is de woning bijzonder licht. De riante living heeft een sfeervolle uitstraling en staat in directe verbinding met de luxe open keuken van het merk Siematic. De keuken is voorzien van diverse hoogwaardige inbouwapparatuur, waaronder een inductiekookplaat, oven, combi-oven, koel-vriescombinatie, vaatwasser en afzuigkap.<br />\n<br />\nHet appartement beschikt over twee ruime en comfortabele slaap-/werkkamers. De master bedroom is ingericht met een tweepersoonsbed en een grote kledingkast. De tweede slaapkamer is voorzien van een eenpersoonsbed, bureau en royale kledingkast en is daarmee ook uitstekend geschikt als werk- of logeerkamer. De luxe badkamer beschikt over een inloopdouche en een dubbele wastafel. Daarnaast zijn er een separaat toilet en een aparte wasruimte met wasmachine en droger.<br />\nEen absoluut pluspunt is het ruime balkon van circa 11 m², gelegen op het westen. Hier kunt u heerlijk genieten van de middag- en avondzon. In de onderbouw bevindt zich bovendien een privéberging van circa 6 m², ideaal voor het stallen van fietsen en het opbergen van spullen.<br />\n<br />\nDe woning is gelegen op een uitstekende locatie in Amsterdam Buitenveldert, direct aan het Gijsbrecht van Aemstelpark. In de directe omgeving vindt u diverse voorzieningen, waaronder de Zuidas, de Vrije Universiteit, de British School of Amsterdam en verschillende scholen en sportfaciliteiten. Ook het Amsterdamse Bos, de Amstel, het Beatrixpark en winkelcentrum Groot Gelderlandplein bevinden zich op korte afstand. Voor de dagelijkse boodschappen ligt er tegenover het complex een kleinschalig winkelcentrum met onder andere supermarkten, een bakker, slager, poelier, kapper en bloemenzaak. Daarnaast zijn er diverse gezellige horecagelegenheden in de buurt, zoals restaurant 't Zusje, Café de Veranda en Eetcafé 1890.<br />\nOok de bereikbaarheid is uitstekend. Diverse tram- en busverbindingen en station Amsterdam Zuid bevinden zich op loopafstand. Vanaf station Amsterdam Zuid bereikt u luchthaven Schiphol binnen circa 15 minuten. Met de auto zijn de A10 en andere uitvalswegen binnen enkele minuten bereikbaar. Parkeren is mogelijk voor de deur middels een parkeervergunning, waarvoor volgens opgave geen wachttijd geldt.<br />\n<br />\n",
    "descriptionEn": "Nijenburg, Amsterdam/Buitenveldert (approx. 83 m²) € 2,850 – Excl. utilities (G/W/E)<br />\nThis modern and sunny 3-room apartment of approximately 83 m² is located in a quiet and green residential area in Amsterdam Buitenveldert. The apartment was fully renovated to a high standard in 2021 and has a luxurious finish throughout. It is situated on the fifth floor of the building, accessible by lift, and offers beautiful open views of the surrounding greenery, water and city.<br />\n<br />\nThanks to the large windows, the apartment is very bright. The spacious living room has a warm and welcoming feel and connects directly to the luxury open-plan kitchen by Siematic. The kitchen is fully equipped with high-quality built-in appliances, including an induction hob, oven, combination microwave oven, fridge-freezer, dishwasher and extractor hood.<br />\n<br />\nThe apartment has two spacious and comfortable bedrooms, which can also be used as home offices. The master bedroom is furnished with a double bed and a large wardrobe. The second bedroom has a single bed, desk and a spacious wardrobe, making it ideal as a home office or guest room. The luxury bathroom features a walk-in shower and double washbasin. There is also a separate toilet and a separate laundry room with a washing machine and dryer.<br />\nOne of the highlights of the apartment is the spacious west-facing balcony of approximately 11 m², where you can enjoy the afternoon and evening sun. In addition, there is a private storage room of approximately 6 m² in the basement, ideal for storing bicycles and other belongings.<br />\n<br />\nThe apartment is located in an excellent area of Amsterdam Buitenveldert, directly next to Gijsbrecht van Aemstelpark. Various facilities are nearby, including the Zuidas business district, Vrije Universiteit Amsterdam, the British School of Amsterdam and several other schools and sports facilities. Amsterdamse Bos, the Amstel river, Beatrixpark and the Groot Gelderlandplein shopping centre are also just a short distance away.<br />\nFor daily shopping, there is a small shopping centre directly opposite the building, with supermarkets, a bakery, butcher, poultry shop, hairdresser and flower shop. There are also several nice restaurants and cafés nearby, including restaurant 't Zusje, Café de Veranda and Eetcafé 1890.<br />\nThe apartment is also very well connected by public transport. Several tram and bus connections, as well as Amsterdam Zuid railway station, are within walking distance. From Amsterdam Zuid, Schiphol Airport can be reached in approximately 15 minutes. By car, the A10 ring road and other main roads can be reached within a few minutes. Parking is available in front of the building with a parking permit, with no waiting list according to the available information.",
    "images": [
-    "89a485349bf9c0c4.jpg",
-    "36fb9f164a05c019.jpg",
-    "08e84b3e059c4daa.jpeg",
-    "8c2e650671d5c1f9.jpg",
-    "749f5fb0791cfaaa.jpg",
-    "0f3aef957501cc7e.jpg",
-    "5aa7ebd219c10d9f.jpg",
-    "bc0627aafe792246.jpg",
-    "6c2928adfef8ed6c.jpg",
-    "d974fd00648d2014.jpg",
-    "de969aeb570bdfc1.jpg",
-    "093eae749be990b1.jpg",
-    "0a4a5eb6bea76d9e.jpg",
-    "fbe36ab3467bc91b.jpg",
-    "b7cbee3b7e2063d4.jpg",
-    "10d6ecaa5c5acd0a.jpg",
-    "94be04cc30fb5c32.jpg",
-    "655baa9c468d2fee.jpg",
-    "ea4fc0880e7f87c6.jpeg",
-    "4e6d3fa181268bdb.jpg",
-    "65f97564fadbcdd6.jpg"
+    "8c155d82f5f69f7b.jpg",
+    "5372a151f10e0e30.jpg",
+    "0db23e53371f7d51.jpeg",
+    "827f73d91ca6834f.jpg",
+    "bc6b74433fa56cb7.jpg",
+    "739d23fe4988631c.jpg",
+    "a791e6068b5e71e4.jpg",
+    "c388b71abfd22f68.jpg",
+    "f5bb311149e4bf11.jpg",
+    "053c2d0a07a0ca52.jpg",
+    "980523b4b41b0fc1.jpg",
+    "b53d6886e00663c3.jpg",
+    "c8f55fa8e05b1345.jpg",
+    "0180ae1ed497778d.jpg",
+    "4124424e72cf323a.jpg",
+    "a57c186459f8725a.jpg",
+    "fd34a09413cc1fd3.jpg",
+    "4229967d29a7cdbe.jpg",
+    "c00a839c450093fd.jpeg",
+    "e5a1db54e2e42a6e.jpg",
+    "6dfc7edf1a7eb3d8.jpg"
    ],
    "sourceUrl": "appartement-te-huur/amstelveen/nijenburg/11119667.html",
    "online": "2026-11-30",
    "created": "2026-11-30",
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119668": {
@@ -4433,7 +4433,7 @@
    "created": "2026-11-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119669": {
@@ -4489,7 +4489,7 @@
    "created": "2026-11-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119670": {
@@ -4551,7 +4551,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-02",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119671": {
@@ -4610,7 +4610,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-04",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119672": {
@@ -4667,7 +4667,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-02",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119673": {
@@ -4754,7 +4754,7 @@
    "created": "2026-12-02",
    "updated": "2026-12-07",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119674": {
@@ -4816,7 +4816,7 @@
    "created": "2026-12-03",
    "updated": "2026-12-04",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119675": {
@@ -4881,7 +4881,7 @@
    "created": "2026-12-03",
    "updated": "2026-12-07",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119676": {
@@ -4934,7 +4934,7 @@
    "created": "2026-12-07",
    "updated": "2026-12-11",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119677": {
@@ -4985,7 +4985,7 @@
    "created": "2026-12-04",
    "updated": "2026-12-11",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119678": {
@@ -5055,7 +5055,7 @@
    "created": "2026-12-10",
    "updated": "2026-12-10",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119679": {
@@ -5114,7 +5114,7 @@
    "created": "2026-12-10",
    "updated": "2026-12-11",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   },
   "11119680": {
@@ -5140,34 +5140,88 @@
    "energy": "A+",
    "furnishing": null,
    "furnishingEn": null,
-   "availableFrom": "2026-12-11",
+   "availableFrom": "2026-12-12",
    "byAgreement": false,
    "descriptionNl": "Frans Halsstraat, Haarlem ( 125m2 ) € 2.950,00 excl. gas/water/electra<br />\n<br />\n* Beschikbaar voor maximaal 6 maanden *<br />\n<br />\nOm de hoek van de Haarlemse binnenstad en het centraal station vind je dit bijzondere dubbele benedenhuis met souterrain, beletage en besloten tuin! Prachtige woning met hoge plafonds, grote ramen en openslaande deuren naar de tuin. <br />\nMet circa 125m2 aan woonoppervlakte en energielabel A+ woon je hier echt fantastisch!<br />\n<br />\nDe ruime lichte woonkamer bevindt zich aan de voorkant van het huis. De keuken is van alle gemakken voorzien en bevindt zicht in het verlengde van de woonkamer. Hier zijn ook openslaande deuren naar de tuin toe, die je met mooi weer helemaal open kan zetten. De extra kamer op deze verdieping kan gebruikt worden als slaapkamer, gastenkamer of is eigenlijk ideaal als werkplek. <br />\n<br />\nIn het souterrain beneden bevinden zich 2 goede slaapkamers een ruime badkamer met bad en douche apart en twee toiletten!<br />\nVia de slaapkamers kan je ook naar de prachtige tuin van 116m2.  Je kan via een achterom ook je fiets stallen in de tuin.<br />\n<br />\nDe woning ligt in de karakteristieke Frans Halsbuurt, net ten noorden van de Haarlemse binnenstad. Op een paar minuten lopen ligt de gezellige Cronjéstraat, waar je terechtkunt voor je dagelijkse boodschappen, de bakker en diverse speciaalzaken. Ook station Haarlem ligt op korte loopafstand. Voor een terrasje of een middag winkelen wandel je zo de binnenstad in. <br />\n<br />\nBijzonderheden:<br />\n- Energielabel: A+<br />\n- Compleet gemeubileerd<br />\n- Vast bedrag gas, water, elektra, tv en internet: € 275,00<br />\n- Per direct beschikbaar<br />\n- Niet geschikt voor delers<br />\n- Huisdieren in overleg<br />\n- Type B contract, maximaal 6 maanden<br />\n- Enkel geschikt voor tijdelijke doelgroep ( https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-verhuren/woning-verhuren-wat-moet-ik-regelen/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren? )<br />\n",
    "descriptionEn": "Frans Halsstraat, Haarlem (125m²) € 2,950.00 excl. gas/water/electricity<br />\n<br />\n* Available for a maximum of 6 months *<br />\n<br />\nJust around the corner from Haarlem’s city center and the central train station, you will find this unique double-level ground-floor residence, featuring a basement, an elevated ground floor, and a private garden! This stunning home boasts high ceilings, large windows, and French doors that open out into the garden.<br />\nWith approximately 125m² of living space and an A+ energy label, this is a truly fantastic place to live!<br />\n<br />\nThe spacious, light-filled living room is located at the front of the house. The kitchen, which comes fully equipped, is situated just beyond the living area. Here, you will also find French doors leading to the garden perfect for opening wide during pleasant weather. An additional room on this floor can serve as a bedroom, a guest room, or an ideal workspace.<br />\n<br />\nThe basement level houses two well-sized bedrooms, a spacious bathroom with a separate bathtub and shower, and two toilets!<br />\nThe bedrooms also provide access to the beautiful 116m² garden. A rear entrance allows for convenient bicycle storage within the garden area.<br />\n<br />\nThe property is located in the characteristic Frans Hals neighborhood, just north of Haarlem’s city center. The lively Cronjéstraat home to daily grocery shops, a bakery, and various specialty stores is only a few minutes' walk away. Haarlem train station is also within easy walking distance, and you can easily stroll into the city center to enjoy a café terrace or an afternoon of shopping. <br />\n<br />\nDetails:<br />\n- Energy label: A+<br />\n- Fully furnished<br />\n- Fixed monthly fee for gas, water, electricity, TV, and internet: € 275.00<br />\n- Available immediately<br />\n- Not suitable for flat-sharing<br />\n- Pets allowed upon consultation<br />\n- Type B tenancy agreement for a maximum of six months.<br />\n- Only available to applicants who fall within one of the eligible categories for temporary tenancy agreements.<br />\n(https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-verhuren/woning-verhuren-wat-moet-ik-regelen/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren).",
    "images": [
-    "3c9b25f17a0a3717.png",
-    "3a7aa838bc1d86c3.jpg",
-    "e4648fe00d47b223.jpg",
-    "2c05d025df01eb0a.jpg",
-    "b79641460a8ebc57.jpg",
-    "8b4e13fa0f4b708e.jpg",
-    "3ad96b1f14e2222c.jpg",
-    "807e7eb22104ae11.jpg",
-    "79e329159a309b1d.jpg",
-    "bf4f872cdeab7d24.jpg",
-    "a3ca0c544de3879e.jpg",
-    "f08efce0cf0fb435.jpg",
-    "3d67206124a368cf.jpg",
-    "2d2bb0026903c3da.png"
+    "072e3e61c92b6ce8.png",
+    "bd7bc73a764c0ad7.jpg",
+    "bd924f59201fef67.jpg",
+    "e4dfcc0291ef9aa8.jpg",
+    "c5c09e121a62a5cd.jpg",
+    "e9534f07e46bf577.jpg",
+    "47ce60a25ff695ac.jpg",
+    "823f8e45ec6eeea2.jpg",
+    "57d5b03dec7c402e.jpg",
+    "211a385e1f56292e.jpg",
+    "1f03cbe4f7a07307.jpg",
+    "c075d44755086c9c.jpg",
+    "8c5363623baf605b.jpg",
+    "ca894bae27a629bc.png"
    ],
    "sourceUrl": "herenhuis-te-huur/haarlem/frans-halsstraat/11119680.html",
    "online": "2026-12-09",
    "created": "2026-12-09",
    "updated": "2026-12-11",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "withdrawn": false
+  },
+  "11119681": {
+   "id": "11119681",
+   "kind": "rent",
+   "own": false,
+   "officeKey": "amstelveen",
+   "status": 0,
+   "statusKey": "nieuw",
+   "active": true,
+   "street": "Dalkruid",
+   "city": "Diemen",
+   "citySlug": "diemen",
+   "slug": "dalkruid-11119681",
+   "typeNl": "Tussenwoning",
+   "price": 2250,
+   "surface": 115,
+   "rooms": 4,
+   "bathrooms": 1,
+   "outside": 71,
+   "plot": null,
+   "year": 1982,
+   "energy": "C",
+   "furnishing": "Gestoffeerd",
+   "furnishingEn": "Upholstered",
+   "availableFrom": null,
+   "byAgreement": true,
+   "descriptionNl": "Dalkruid, Diemen (ca. 115m2) €2250,- excl. G/W/E<br />\nIn de geliefde, rustige en kindvriendelijke Kruidenwijk in Diemen Zuid ligt deze ruime en ongemeubileerde 4-kamer eengezinswoning met een woonoppervlakte van circa 115 m². De woning beschikt over een eigen parkeerplaats op het terrein en biedt volop ruimte voor comfortabel wonen. Dankzij de praktische indeling, de fijne woonomgeving en de centrale ligging is dit een ideale woning voor stellen en gezinnen die op zoek zijn naar ruimte, rust en goede voorzieningen in de directe omgeving.<br />\n<br />\nVia de entree bereikt u de hal met toegang tot de verschillende vertrekken op de begane grond. De woning beschikt over een ruime en lichte woonkamer met voldoende ruimte voor een comfortabele zithoek en een gezellige eethoek. De grote raampartijen zorgen voor een prettige lichtinval en een aangename sfeer. De keuken biedt voldoende ruimte om uitgebreid te koken en beschikt over divers keukenapparatuur.<br />\n<br />\nOp de verdiepingen bevinden zich meerdere slaapkamers, die uitstekend geschikt zijn als slaap-, werk- of kinderkamer. Daarnaast beschikt de woning over een badkamer en de gebruikelijke sanitaire voorzieningen. Met in totaal vier kamers en een woonoppervlakte van circa 115 m² biedt deze woning volop mogelijkheden om de ruimtes naar eigen wens in te richten.<br />\n<br />\nEen groot pluspunt is de ligging in de populaire Kruidenwijk. Deze wijk staat bekend om haar rustige, groene en kindvriendelijke karakter en is bijzonder geliefd bij gezinnen. Op korte afstand bevinden zich winkelcentrum Kruidenhof, het zwembad en sportcentrum, verschillende basisscholen en diverse speelvoorzieningen. Ook voor sport en recreatie zijn er volop mogelijkheden in de directe omgeving. Daarnaast is de bereikbaarheid uitstekend. Met diverse openbaarvervoersverbindingen en goede uitvalswegen richting Amsterdam, Amstelveen en de rest van de Randstad is de woning zowel met de auto als met het openbaar vervoer goed bereikbaar.<br />\n",
+   "descriptionEn": "Dalkruid, Diemen (ca. 115m2) €2250,- excl. G/W/E<br />\nLocated in the quiet and family-friendly Kruidenwijk neighbourhood in Diemen Zuid, we offer this spacious, unfurnished 4-room family home for rent. The property has a living area of approximately 115 m² and comes with a private parking space on the property. It is an ideal home for anyone looking for space, comfort and a pleasant living environment.<br />\n<br />\nUpon entering, you will find the hallway with access to the living room and kitchen. The living room offers plenty of space for both a comfortable sitting area and a dining area. Thanks to its practical layout, the home can easily be furnished to suit your own needs. The kitchen is connected to the living area and offers plenty of space for everyday cooking.<br />\n<br />\nOn the upper floors, you will find several bedrooms that can be used as bedrooms, a home office or children's rooms. The property also has a bathroom and other standard facilities. With four rooms and approximately 115 m² of living space, the home offers plenty of room for a family or anyone who would like some extra space.<br />\n<br />\nThe property is located in the popular Kruidenwijk neighbourhood, known for its quiet, green and family-friendly surroundings. Within a short distance, you will find shopping centre Kruidenhof, the swimming pool and sports centre, as well as several primary schools. There are also various playgrounds and green areas nearby.<br />\nThe property is also very well connected. Amsterdam, Amstelveen and other surrounding areas are easy to reach by both car and public transport. The combination of a quiet residential area and all daily facilities nearby makes this a very pleasant place to live.",
+   "images": [
+    "9a16e3a925a7d64f.jpeg",
+    "0f340c7443b6f3e2.png",
+    "eca60f53231871f0.png",
+    "42cac9a16ef97a8c.png",
+    "2c7470b9c4d98c87.jpeg",
+    "31a7e648eb5849e0.png",
+    "46757b062121f782.png",
+    "8298b45d5dde926d.png",
+    "cf1b2820c3c7c3a2.png",
+    "8f7775241ed2e0a6.png",
+    "ee573ea9f6500afb.png",
+    "3af9916b9af0e4e2.jpeg",
+    "c634c3800685677c.png",
+    "906bcfea7e654e54.png",
+    "9cc69f74178b392a.jpeg",
+    "c7319960493551dd.jpeg",
+    "30070f596da95e04.jpeg"
+   ],
+   "sourceUrl": "tussenwoning-te-huur/amstelveen/dalkruid/11119681.html",
+   "online": "2026-12-03",
+   "created": "2026-12-03",
+   "updated": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
    "withdrawn": false
   }
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
