@@ -115,7 +115,7 @@
    "created": "2026-08-10",
    "updated": "2026-09-07",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119538": {
@@ -702,7 +702,7 @@
    "created": "2026-08-31",
    "updated": "2026-11-28",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119574": {
@@ -1012,7 +1012,7 @@
    "created": "2026-09-24",
    "updated": "2026-12-08",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-12-08",
    "closedOn": "2026-12-08"
@@ -1529,7 +1529,7 @@
    "created": "2026-10-09",
    "updated": "2026-10-29",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119607": {
@@ -1872,7 +1872,7 @@
    "created": "2026-10-16",
    "updated": "2026-12-01",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "own": true,
    "officeKey": "haarlem",
@@ -2078,7 +2078,7 @@
    "created": "2026-10-20",
    "updated": "2026-10-28",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119620": {
@@ -2606,7 +2606,7 @@
    "created": "2026-11-02",
    "updated": "2026-12-14",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119630": {
@@ -2909,7 +2909,7 @@
    "created": "2026-10-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119638": {
@@ -2993,7 +2993,7 @@
    "created": "2026-11-09",
    "updated": "2026-11-16",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119639": {
@@ -3054,7 +3054,7 @@
    "created": "2026-11-09",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-12-07"
   },
@@ -3203,7 +3203,7 @@
    "created": "2026-11-11",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-12-08",
    "closedOn": "2026-12-08"
@@ -3330,7 +3330,7 @@
    "created": "2026-11-11",
    "updated": "2026-12-01",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119647": {
@@ -3402,7 +3402,7 @@
    "created": "2026-11-13",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119649": {
@@ -3537,7 +3537,7 @@
    "created": "2026-11-16",
    "updated": "2026-12-11",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119651": {
@@ -3589,7 +3589,7 @@
    "created": "2026-11-16",
    "updated": "2026-12-02",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119652": {
@@ -3643,7 +3643,7 @@
    "created": "2026-11-17",
    "updated": "2026-12-09",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-11-27"
   },
@@ -3703,7 +3703,7 @@
    "created": "2026-11-18",
    "updated": "2026-12-12",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119654": {
@@ -3761,7 +3761,7 @@
    "created": "2026-11-19",
    "updated": "2026-12-10",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-11-27",
    "closedOn": "2026-12-11"
@@ -3878,7 +3878,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-12-09",
    "closedOn": "2026-12-09"
@@ -3951,7 +3951,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-25",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119658": {
@@ -4026,7 +4026,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119659": {
@@ -4087,7 +4087,7 @@
    "created": "2026-11-23",
    "updated": "2026-12-08",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119660": {
@@ -4151,7 +4151,7 @@
    "created": "2026-11-23",
    "updated": "2026-11-28",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119662": {
@@ -4203,7 +4203,7 @@
    "created": "2026-11-24",
    "updated": "2026-12-10",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-12-11",
    "closedOn": "2026-12-11"
@@ -4259,7 +4259,7 @@
    "created": "2026-11-27",
    "updated": "2026-11-30",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119666": {
@@ -4321,7 +4321,7 @@
    "created": "2026-11-27",
    "updated": "2026-12-07",
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119667": {
@@ -4329,8 +4329,8 @@
    "kind": "rent",
    "own": false,
    "officeKey": "amstelveen",
-   "status": 0,
-   "statusKey": "nieuw",
+   "status": 1,
+   "statusKey": "beschikbaar",
    "active": true,
    "street": "Nijenburg",
    "city": "Amsterdam",
@@ -4375,11 +4375,11 @@
     "6dfc7edf1a7eb3d8.jpg"
    ],
    "sourceUrl": "appartement-te-huur/amstelveen/nijenburg/11119667.html",
-   "online": "2026-11-30",
+   "online": "2026-12-15",
    "created": "2026-11-30",
    "updated": "2026-12-11",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119668": {
@@ -4433,7 +4433,7 @@
    "created": "2026-11-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119669": {
@@ -4441,8 +4441,8 @@
    "kind": "rent",
    "own": false,
    "officeKey": "amsterdam",
-   "status": 0,
-   "statusKey": "nieuw",
+   "status": 1,
+   "statusKey": "beschikbaar",
    "active": true,
    "street": "Mary van der Sluisstraat",
    "city": "Amsterdam",
@@ -4489,7 +4489,7 @@
    "created": "2026-11-30",
    "updated": "2026-12-01",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119670": {
@@ -4551,7 +4551,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-02",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119671": {
@@ -4610,7 +4610,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-04",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119672": {
@@ -4667,7 +4667,7 @@
    "created": "2026-12-01",
    "updated": "2026-12-14",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-12-14"
   },
@@ -4755,7 +4755,7 @@
    "created": "2026-12-02",
    "updated": "2026-12-07",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119674": {
@@ -4817,7 +4817,7 @@
    "created": "2026-12-03",
    "updated": "2026-12-14",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false,
    "dealOn": "2026-12-14"
   },
@@ -4883,7 +4883,7 @@
    "created": "2026-12-03",
    "updated": "2026-12-07",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119676": {
@@ -4936,7 +4936,7 @@
    "created": "2026-12-07",
    "updated": "2026-12-11",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119677": {
@@ -4962,32 +4962,32 @@
    "energy": "C",
    "furnishing": null,
    "furnishingEn": null,
-   "availableFrom": "2026-12-11",
+   "availableFrom": "2026-12-15",
    "byAgreement": false,
    "descriptionNl": "Meander / Amstelveen (ca. 92m2) €2500,- excl. G/W/E<br />\nDit ruime en lichte appartement van circa 92 m², gelegen op de vijfde verdieping, combineert ruimte en comfort met een zonnig balkon op het zuidwesten en een uitstekende locatie direct naast het Stadshart van Amstelveen.<br />\n<br />\nVia de entree van het complex bereik je met de lift de vijfde verdieping. Vanuit de centrale hal zijn alle vertrekken bereikbaar. De ruime woonkamer is dankzij de grote raampartijen heerlijk licht en biedt voldoende ruimte voor een comfortabele zit- en eethoek. Vanuit de woonkamer heb je direct toegang tot het balkon, waar je dankzij de ligging op het zuidwesten volop kunt genieten van de middag- en avondzon. De keuken sluit mooi aan op de woonkamer en zorgt voor een prettige, open leefruimte.<br />\n<br />\nHet appartement beschikt over twee goed bemeten slaapkamers. De badkamer is voorzien van een ligbad en een dubbele wastafel. Het toilet bevindt zich separaat in de hal. Daarnaast beschikt de woning over praktische inpandige bergruimte en een separate berging op de begane grond, ideaal voor het stallen van fietsen en het opbergen van overige spullen.<br />\n<br />\nDe ligging is bijzonder centraal. Het Stadshart van Amstelveen bevindt zich letterlijk om de hoek en biedt een uitgebreid aanbod aan winkels, supermarkten, restaurants en cafés. Ook het openbaar vervoer bevindt zich op korte afstand. Via de nabijgelegen uitvalswegen, waaronder de A9, zijn Amsterdam, Schiphol en andere delen van de Randstad uitstekend bereikbaar.",
    "descriptionEn": "Meander / Amstelveen (approx. 92 m²) | € 2,500 per month excl. G/W/E<br />\nThis spacious and bright apartment of approximately 92 m² is located on the fifth floor. It offers plenty of space and comfort, a sunny southwest-facing balcony and an excellent location right next to the Stadshart shopping centre in Amstelveen.<br />\n<br />\nYou can reach the fifth floor by lift from the main entrance of the building. From the central hallway, you have access to all rooms. The spacious living room has large windows, allowing plenty of natural light to come in. There is enough space for a comfortable seating area and dining table. The living room also provides direct access to the balcony, where you can enjoy the afternoon and evening sun thanks to its southwest-facing position. The kitchen is connected to the living room, creating a pleasant open living space.<br />\n<br />\nThe apartment has two good-sized bedrooms. The bathroom is fitted with a bathtub and a double sink. The toilet is located separately in the hallway. The apartment also has practical storage space inside the property, as well as a separate storage room on the ground floor, ideal for bicycles and other belongings.<br />\n<br />\nThe location is one of the main highlights of this apartment. The Stadshart shopping centre is just around the corner and offers a wide range of shops, supermarkets, restaurants and cafés. Public transport is also within walking distance. The nearby A9 motorway provides easy access to Amsterdam, Schiphol Airport and other parts of the Netherlands.",
    "images": [
-    "030c34413403a26b.jpg",
-    "8568b374713ff5f8.jpg",
-    "ab1e0e7840871db1.jpg",
-    "cfd5b05cd110277e.png",
-    "9fd6c3c63d8623ee.jpg",
-    "3ceeb657a0104b24.png",
-    "e93fe6f6716c7938.jpg",
-    "50631b5f3b7281be.jpg",
-    "09d59a813529838b.jpg",
-    "9c037a907d2443d6.jpg",
-    "625249bea71e43b1.jpg",
-    "6dc3d4dff13d04c2.png",
-    "5fad57329a864023.jpg",
-    "f180dbdfeffda545.jpg"
+    "42ee4ae66a2a3375.jpg",
+    "a5b494d1743445c7.jpg",
+    "6389c87df5093821.jpg",
+    "f09526a798c99216.png",
+    "0d880758032b49ae.jpg",
+    "d37e5f59c78fb3d5.png",
+    "66bed939f709ca47.jpg",
+    "dc836ba2bfa91790.jpg",
+    "3432ac4af478d25a.jpg",
+    "f7f6344165cea26d.jpg",
+    "1f89d38c2de23031.jpg",
+    "e2462442f4ab22f6.png",
+    "8e9938a78f8dd351.jpg",
+    "21be906b6f03c079.jpg"
    ],
    "sourceUrl": "appartement-te-huur/amstelveen/meander/11119677.html",
    "online": "2026-12-04",
    "created": "2026-12-04",
-   "updated": "2026-12-11",
+   "updated": "2026-12-14",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119678": {
@@ -5057,7 +5057,7 @@
    "created": "2026-12-10",
    "updated": "2026-12-10",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119679": {
@@ -5116,7 +5116,7 @@
    "created": "2026-12-10",
    "updated": "2026-12-11",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119680": {
@@ -5139,35 +5139,36 @@
    "outside": 116,
    "plot": null,
    "year": 1900,
-   "energy": null,
-   "furnishing": "Gemeubileerd",
-   "furnishingEn": "Furnished",
-   "availableFrom": "2026-12-12",
+   "energy": "A+",
+   "furnishing": null,
+   "furnishingEn": null,
+   "availableFrom": "2026-12-15",
    "byAgreement": false,
-   "descriptionNl": "<p>Frans Halsstraat, Haarlem ( 125m2 ) &euro; 2.950,00 excl. gas/water/electra<br /> <br /> * Beschikbaar voor maximaal 6 maanden *<br /> <br /> Om de hoek van de Haarlemse binnenstad en het centraal station vind je dit bijzondere dubbele benedenhuis met souterrain, beletage en besloten tuin! Prachtige woning met hoge plafonds, grote ramen en openslaande deuren naar de tuin. <br /> Met circa 125m2 aan woonoppervlakte en energielabel A+ woon je hier echt fantastisch!<br /> <br /> De ruime lichte woonkamer bevindt zich aan de voorkant van het huis. De keuken is van alle gemakken voorzien en bevindt zicht in het verlengde van de woonkamer. Hier zijn ook openslaande deuren naar de tuin toe, die je met mooi weer helemaal open kan zetten. De extra kamer op deze verdieping kan gebruikt worden als slaapkamer, gastenkamer of is eigenlijk ideaal als werkplek. <br /> <br /> In het souterrain beneden bevinden zich 2 goede slaapkamers een ruime badkamer met bad en douche apart en twee toiletten!<br /> Via de slaapkamers kan je ook naar de prachtige tuin van 116m2. Je kan via een achterom ook je fiets stallen in de tuin.<br /> <br /> De woning ligt in de karakteristieke Frans Halsbuurt, net ten noorden van de Haarlemse binnenstad. Op een paar minuten lopen ligt de gezellige Cronj&eacute;straat, waar je terechtkunt voor je dagelijkse boodschappen, de bakker en diverse speciaalzaken. Ook station Haarlem ligt op korte loopafstand. Voor een terrasje of een middag winkelen wandel je zo de binnenstad in. <br /> <br /> Bijzonderheden:<br /> - Energielabel: A+<br /> - Compleet gemeubileerd<br /> - Vast bedrag gas, water, elektra, tv en internet: &euro; 275,00<br /> - Per direct beschikbaar<br /> - Niet geschikt voor delers<br /> - Huisdieren in overleg<br /> - Type B contract, maximaal 6 maanden<br /> - Enkel geschikt voor tijdelijke doelgroep ( https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-verhuren/woning-verhuren-wat-moet-ik-regelen/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren? )</p>",
-   "descriptionEn": "<p>Frans Halsstraat, Haarlem (125m&sup2;) &euro; 2,950.00 excl. gas/water/electricity<br /> <br /> * Available for a maximum of 6 months *<br /> <br /> Just around the corner from Haarlem&rsquo;s city center and the central train station, you will find this unique double-level ground-floor residence, featuring a basement, an elevated ground floor, and a private garden! This stunning home boasts high ceilings, large windows, and French doors that open out into the garden.<br /> With approximately 125m&sup2; of living space and an A+ energy label, this is a truly fantastic place to live!<br /> <br /> The spacious, light-filled living room is located at the front of the house. The kitchen, which comes fully equipped, is situated just beyond the living area. Here, you will also find French doors leading to the garden perfect for opening wide during pleasant weather. An additional room on this floor can serve as a bedroom, a guest room, or an ideal workspace.<br /> <br /> The basement level houses two well-sized bedrooms, a spacious bathroom with a separate bathtub and shower, and two toilets!<br /> The bedrooms also provide access to the beautiful 116m&sup2; garden. A rear entrance allows for convenient bicycle storage within the garden area.<br /> <br /> The property is located in the characteristic Frans Hals neighborhood, just north of Haarlem&rsquo;s city center. The lively Cronj&eacute;straat home to daily grocery shops, a bakery, and various specialty stores is only a few minutes' walk away. Haarlem train station is also within easy walking distance, and you can easily stroll into the city center to enjoy a caf&eacute; terrace or an afternoon of shopping. <br /> <br /> Details:<br /> - Energy label: A+<br /> - Fully furnished<br /> - Fixed monthly fee for gas, water, electricity, TV, and internet: &euro; 275.00<br /> - Available immediately<br /> - Not suitable for flat-sharing<br /> - Pets allowed upon consultation<br /> - Type B tenancy agreement for a maximum of six months.<br /> - Only available to applicants who fall within one of the eligible categories for temporary tenancy agreements.<br /> (https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-verhuren/woning-verhuren-wat-moet-ik-regelen/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren).</p>",
+   "descriptionNl": "Frans Halsstraat, Haarlem ( 125m2 ) € 2.950,00 excl. gas/water/electra<br />\n<br />\n* Beschikbaar voor maximaal 6 maanden *<br />\n<br />\nOm de hoek van de Haarlemse binnenstad en het centraal station vind je dit bijzondere dubbele benedenhuis met souterrain, beletage en besloten tuin! Prachtige woning met hoge plafonds, grote ramen en openslaande deuren naar de tuin. <br />\nMet circa 125m2 aan woonoppervlakte en energielabel A+ woon je hier echt fantastisch!<br />\n<br />\nDe ruime lichte woonkamer bevindt zich aan de voorkant van het huis. De keuken is van alle gemakken voorzien en bevindt zicht in het verlengde van de woonkamer. Hier zijn ook openslaande deuren naar de tuin toe, die je met mooi weer helemaal open kan zetten. De extra kamer op deze verdieping kan gebruikt worden als slaapkamer, gastenkamer of is eigenlijk ideaal als werkplek. <br />\n<br />\nIn het souterrain beneden bevinden zich 2 goede slaapkamers een ruime badkamer met bad en douche apart en twee toiletten!<br />\nVia de slaapkamers kan je ook naar de prachtige tuin van 116m2.  Je kan via een achterom ook je fiets stallen in de tuin.<br />\n<br />\nDe woning ligt in de karakteristieke Frans Halsbuurt, net ten noorden van de Haarlemse binnenstad. Op een paar minuten lopen ligt de gezellige Cronjéstraat, waar je terechtkunt voor je dagelijkse boodschappen, de bakker en diverse speciaalzaken. Ook station Haarlem ligt op korte loopafstand. Voor een terrasje of een middag winkelen wandel je zo de binnenstad in. <br />\n<br />\nBijzonderheden:<br />\n- Energielabel: A+<br />\n- Compleet gemeubileerd<br />\n- Vast bedrag gas, water, elektra, tv en internet: € 275,00<br />\n- Per direct beschikbaar<br />\n- Niet geschikt voor delers<br />\n- Huisdieren in overleg<br />\n- Type B contract, maximaal 6 maanden<br />\n- Enkel geschikt voor tijdelijke doelgroep ( https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-verhuren/woning-verhuren-wat-moet-ik-regelen/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren? )<br />\n",
+   "descriptionEn": "Frans Halsstraat, Haarlem (125m²) € 2,950.00 excl. gas/water/electricity<br />\n<br />\n* Available for a maximum of 6 months *<br />\n<br />\nJust around the corner from Haarlem’s city center and the central train station, you will find this unique double-level ground-floor residence, featuring a basement, an elevated ground floor, and a private garden! This stunning home boasts high ceilings, large windows, and French doors that open out into the garden.<br />\nWith approximately 125m² of living space and an A+ energy label, this is a truly fantastic place to live!<br />\n<br />\nThe spacious, light-filled living room is located at the front of the house. The kitchen, which comes fully equipped, is situated just beyond the living area. Here, you will also find French doors leading to the garden perfect for opening wide during pleasant weather. An additional room on this floor can serve as a bedroom, a guest room, or an ideal workspace.<br />\n<br />\nThe basement level houses two well-sized bedrooms, a spacious bathroom with a separate bathtub and shower, and two toilets!<br />\nThe bedrooms also provide access to the beautiful 116m² garden. A rear entrance allows for convenient bicycle storage within the garden area.<br />\n<br />\nThe property is located in the characteristic Frans Hals neighborhood, just north of Haarlem’s city center. The lively Cronjéstraat home to daily grocery shops, a bakery, and various specialty stores is only a few minutes' walk away. Haarlem train station is also within easy walking distance, and you can easily stroll into the city center to enjoy a café terrace or an afternoon of shopping. <br />\n<br />\nDetails:<br />\n- Energy label: A+<br />\n- Fully furnished<br />\n- Fixed monthly fee for gas, water, electricity, TV, and internet: € 275.00<br />\n- Available immediately<br />\n- Not suitable for flat-sharing<br />\n- Pets allowed upon consultation<br />\n- Type B tenancy agreement for a maximum of six months.<br />\n- Only available to applicants who fall within one of the eligible categories for temporary tenancy agreements.<br />\n(https://www.rijksoverheid.nl/themas/bouwen-en-wonen/woning-verhuren/woning-verhuren-wat-moet-ik-regelen/vraag-en-antwoord/huurwoning-zoeken/wanneer-kan-ik-tijdelijk-huren).",
    "images": [
-    "072e3e61c92b6ce8.png",
-    "bd7bc73a764c0ad7.jpg",
-    "bd924f59201fef67.jpg",
-    "e4dfcc0291ef9aa8.jpg",
-    "c5c09e121a62a5cd.jpg",
-    "e9534f07e46bf577.jpg",
-    "47ce60a25ff695ac.jpg",
-    "823f8e45ec6eeea2.jpg",
-    "57d5b03dec7c402e.jpg",
-    "211a385e1f56292e.jpg",
-    "1f03cbe4f7a07307.jpg",
-    "c075d44755086c9c.jpg",
-    "8c5363623baf605b.jpg",
-    "ca894bae27a629bc.png"
+    "7eb844f6c6351031.png",
+    "62c0fcca7b4dade4.jpg",
+    "ce6d19c1733362bc.jpg",
+    "ddcb3a9f51c0ee41.jpg",
+    "147c03bc58d76e8d.jpg",
+    "448f9fb393360052.jpg",
+    "1864a2a6c4877d5f.jpg",
+    "96714a4b57022dcf.jpg",
+    "bf01547aba44568c.jpg",
+    "8e060ac916c50aa8.jpg",
+    "f31494cfc55a97c2.jpg",
+    "11fe92a1a65d943f.jpg",
+    "1de460366dbec8b3.jpg",
+    "40ac3cf520b45f45.png",
+    "2583df51828f7f6d.png"
    ],
    "sourceUrl": "herenhuis-te-huur/haarlem/frans-halsstraat/11119680.html",
    "online": "2026-12-09",
    "created": "2026-12-09",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119681": {
@@ -5221,7 +5222,7 @@
    "created": "2026-12-03",
    "updated": "2026-12-14",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   },
   "11119682": {
@@ -5284,11 +5285,60 @@
    "sourceUrl": "tussenverdieping-te-huur/amsterdam/baden-powellweg/11119682.html",
    "online": "2026-12-14",
    "created": "2026-12-14",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-15",
+   "withdrawn": false
+  },
+  "11119683": {
+   "id": "11119683",
+   "kind": "rent",
+   "own": true,
+   "officeKey": "haarlem",
+   "status": 0,
+   "statusKey": "nieuw",
+   "active": true,
+   "street": "Passage",
+   "city": "Zandvoort",
+   "citySlug": "zandvoort",
+   "slug": "passage-11119683",
+   "typeNl": "Appartement",
+   "price": 1750,
+   "surface": 68,
+   "rooms": 2,
+   "bathrooms": 1,
+   "outside": 5,
+   "plot": null,
+   "year": 1972,
+   "energy": "B",
+   "furnishing": "Gemeubileerd",
+   "furnishingEn": "Furnished",
+   "availableFrom": "2027-01-21",
+   "byAgreement": false,
+   "descriptionNl": "Passage, Zandvoort €1.750,00 ( excl. gas/water/electra ) <br />\n<br />\nHeerlijk modern en licht -hoek- appartement met waanzinnig en vrij uitzicht op het strand en wijde omgeving, waar je zo in kunt! <br />\n<br />\nOp de 10e en één na hoogste etage bevindt zich dit volledig gemeubileerd en gestoffeerde 2 kamer HOEK-appartement. De zonnige balkons zijn gelegen op het zuiden en westen over de volle breedte van het appartement. Geniet vanuit elk raam dat een fantastisch uitzicht heeft over strand, zee, duinen en dorp.<br />\n<br />\nBegane grond met bellentableau en videofooninstallatie, toegang naar de 2 liften.<br />\n<br />\nMet de lift ga je naar de 10de etage, hier kom je bij de entree/hal, separaat toilet met fonteintje (recent vernieuwd), lichte ruime woonkamer met toegang tot het L-vormige balkon gelegen op het zuiden en westen, moderne landelijke open keuken voorzien van diverse inbouwapparatuur zoals inductie kookplaat, oven, vaatwasser en combi koelkast, magnetron en afzuigkap.<br />\n<br />\nDe ruime slaapkamer, wederom met prachtig uitzicht, is voorzien van een hoek kastenopstelling (walk in closet) met veel bergruimte voor kleding/schoenen en 2-persoonsbed, toegang tot de recent vernieuwde badkamer welke is voorzien van een royale inloopdouche, wastafel met spiegelkast, kastruimte en wasmachine/droger. <br />\n<br />\nExtra kastruimte op de overloop, en in de onderbouw een afsluitbare berging met diverse planken.<br />\n<br />\nIn de directe nabijheid van winkels, openbaar vervoer en het strand op steenworp afstand.<br />\nGeniet van de heerlijke loungeplek bij het raamkozijn!<br />\n<br />\nBijzonderheden:<br />\n- Energielabel B<br />\n- Volledig gemeubileerd<br />\n- Beschikbaar voor min 12 maanden per 21 Januari 2027<br />\n- Voorschot G/W/E: € 150,00 per maand<br />\n- Servicekosten: € 60,00 per maand<br />\n- Lift aanwezig<br />\n- Berging aanwezig<br />\n- 1 parkeerplek voor 60 euro per jaar, middels een bewonersvergunning, aan te vragen bij de gemeente Zandvoort.<br />\n- Geen huisdieren<br />\n",
+   "descriptionEn": "Passage, Zandvoort – €1,750.00 per month (excluding gas, water and electricity)<br />\n<br />\nA wonderfully modern and bright corner apartment with breathtaking, unobstructed views of the beach and surrounding area, ready for you to move straight in!<br />\n<br />\nSituated on the 10th and second-highest floor, this fully furnished one-bedroom corner apartment features sunny south- and west-facing balconies extending across the full width of the apartment. Enjoy spectacular views of the beach, sea, dunes and village from every window.<br />\n<br />\nGround floor entrance with a doorbell panel, video intercom system and access to two lifts.<br />\n<br />\nThe lift takes you to the 10th floor, where you will find the entrance hall, a recently renovated separate toilet with a washbasin and a bright, spacious living room with access to the south- and west-facing L-shaped balcony. The modern, country-style open-plan kitchen is equipped with various built-in appliances, including an induction hob, oven, dishwasher, fridge-freezer, microwave and extractor hood.<br />\n<br />\nThe spacious bedroom, once again offering stunning views, features a corner walk-in wardrobe with plenty of storage space for clothes and shoes, as well as a double bed. The bedroom provides access to the recently renovated bathroom, which features a generous walk-in shower, a washbasin with a mirrored cabinet, additional storage space and a washing machine and dryer.<br />\n<br />\nAdditional cupboard space is available on the landing, and there is a private, lockable storage unit with shelving in the basement.<br />\n<br />\nConveniently located close to shops and public transport, with the beach just a stone’s throw away.<br />\n<br />\nEnjoy the cosy lounge area by the window while taking in the spectacular views!<br />\n<br />\nKey features:<br />\n- Energy label B<br />\n- Fully furnished<br />\n- Available from 21 January 2027 for a minimum of 12 months<br />\n- Advance payment for gas, water and electricity of € 150.00 per month<br />\n- Service charges of € 60.00 per month<br />\n- Lift available<br />\n- Private storage units<br />\n- One parking space available for €60.00 per year<br />\n- No pets allowed",
+   "images": [
+    "9336c172ca5e471e.png",
+    "814ec40fb889a69d.jpg",
+    "b35954ec9ad63b77.jpg",
+    "c833335eab085839.jpg",
+    "2d5ac2f19fcca20c.jpg",
+    "7b34c230d9519630.jpg",
+    "f120f276b851f81b.jpg",
+    "4b2ade63f3648db3.jpg",
+    "a2df0ec358cfad55.jpg",
+    "bd68d89d8d583695.jpg",
+    "be2de1572d2b37d3.jpg",
+    "755455e221df2c8e.jpg"
+   ],
+   "sourceUrl": "appartement-te-huur/haarlem/passage/11119683.html",
+   "online": "2026-12-14",
+   "created": "2026-12-14",
+   "updated": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "lastSeen": "2026-12-15",
    "withdrawn": false
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
